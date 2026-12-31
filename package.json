@@ -57,5 +57,8 @@
       "version": "11.29.2",
       "onFail": "download"
     }
+  },
+  "engines": {
+    "node": ">=24"
   }
 }
