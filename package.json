@@ -1,5 +1,5 @@
 {
-  "name": "parse-git-log",
+  "name": "commitlogs",
   "version": "0.0.0",
   "description": "Parse git log into typed commit objects using Node.js streams and async iterators. Zero dependencies, TypeScript.",
   "keywords": [
@@ -13,15 +13,15 @@
     "stream",
     "typescript"
   ],
-  "homepage": "https://github.com/outslept/parse-git-log#readme",
+  "homepage": "https://github.com/outslept/commitlogs#readme",
   "bugs": {
-    "url": "https://github.com/outslept/parse-git-log/issues"
+    "url": "https://github.com/outslept/commitlogs/issues"
   },
   "license": "MIT",
   "author": "outslept",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/outslept/parse-git-log.git"
+    "url": "git+https://github.com/outslept/commitlogs.git"
   },
   "files": [
     "dist"
