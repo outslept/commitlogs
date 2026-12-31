@@ -38,12 +38,14 @@
     "build": "vp pack",
     "dev": "vp pack --watch",
     "test": "vp test",
+    "coverage": "vp test --coverage",
     "check": "vp check",
     "prepublishOnly": "vp run build",
     "prepare": "vp config"
   },
   "devDependencies": {
     "@types/node": "^26.1.1",
+    "@vitest/coverage-v8": "4.1.11",
     "bumpp": "^11.1.0",
     "typescript": "^7.0.2",
     "vite": "catalog:",
@@ -52,7 +54,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "11.23.0",
+      "version": "11.29.2",
       "onFail": "download"
     }
   }
